@@ -1,0 +1,116 @@
+* {
+    box-sizing: border-box; 
+}
+
+body {
+    font-family: Tahoma;
+    background-color: #f9f9f9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.form-container {
+    background: white;
+    padding: 100px;
+    border-radius: 50px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    width: 100%;
+    max-width: 400px;
+}
+        
+.header {
+    display: flex;
+    flex-direction: column; 
+    align-items: center;    
+    justify-content: center;
+    margin-bottom: 20px;
+    gap: 10px;              
+}
+
+.logo {
+    max-height: 100px;
+}
+
+
+.btn-link {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    color: #333;
+}
+
+.btn-link--active {
+    color: #46A358;
+}
+
+
+.form-group {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column; 
+}
+
+.form-group label {
+    margin-bottom: 8px;
+    font-size: 14px;
+    color: #333;
+}
+
+.input-field {
+    padding: 12px;
+    border: 1px solid #eaeaea;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.input-field:focus {
+    border-color: #46A358;
+    outline: none;
+}
+
+.btn {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-main {
+    background-color: #46A358;
+    color: white;
+    margin-top: 10px;
+}
+
+.btn-main:hover {
+    background-color: #3c8f4b;
+}
+
+.social-login {
+    margin-top: 30px;
+    text-align: center;
+}
+
+.social-text {
+    color: #777;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.btn-google {
+    background-color: white;
+    border: 1px solid #ddd;
+    color: #333;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
